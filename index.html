@@ -186,10 +186,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </main>
 <footer><span>© 2026 Sara Yu · Last updated December 2026</span><span class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ko" aria-pressed="false" lang="ko">한국어</button></span></footer>
 <script>
-// Switch language in place; remember the choice.
-function setLang(l){for(const id of['en','ko'])document.getElementById(id).hidden=id!==l;document.documentElement.lang=l;for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===l);try{localStorage.lang=l}catch(e){}}
+// Switch language in place; every visit starts in English.
+function setLang(l){for(const id of['en','ko'])document.getElementById(id).hidden=id!==l;document.documentElement.lang=l;for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===l)}
 for(const b of document.querySelectorAll('.lang button'))b.onclick=()=>setLang(b.dataset.l);
-try{if(localStorage.lang==='ko')setLang('ko')}catch(e){}
 </script>
 </body>
 </html>
