@@ -37,10 +37,12 @@ b,strong{color:var(--h)}.top p b{font-weight:600}
 .note{color:var(--mute);font-size:14px}
 footer{max-width:1000px;margin:0 auto;padding:0 24px 40px;color:var(--mute);font-size:14px}
 @media(max-width:700px){main{padding:36px 18px}.top{grid-template-columns:minmax(0,1fr);gap:20px}.photo{max-width:200px}}
+.lang{display:flex;justify-content:flex-end;gap:12px;font-size:14px;margin-bottom:16px}.lang [aria-current]{color:var(--mute);text-decoration:none}
 </style>
 </head>
 <body>
 <main>
+<nav class="lang" aria-label="Language"><a href="./" aria-current="page" lang="en">English</a><a href="ko.html" lang="ko">한국어</a></nav>
 
 <section class="top">
   <img class="photo" src="photo.jpg" alt="Sara Yu" width="640" height="800">
@@ -68,7 +70,7 @@ footer{max-width:1000px;margin:0 auto;padding:0 24px 40px;color:var(--mute);font
   <div class="e"><span><b><a href="https://www.sookmyung.ac.kr/">Sookmyung Women's University</a></b>, Seoul, Republic of Korea</span><span><a href="http://cs.sookmyung.ac.kr/~kylee/dilab/">Data Intelligence Laboratory</a></span><span>Graduate Researcher • 2023 – 2024</span><span>Undergraduate Research Intern • 2021 – 2023</span></div>
 </section>
 
-<section>
+<section id="publications">
   <h2>Publications</h2>
   <h3>Journal Publications</h3>
   <div class="pub"><span><span class="id">[j.2]</span><span class="t">An LSH-based Bulk Loading Method for HNSW Indexes</span></span><span><strong>S. Yu</strong> and K. Y. Lee</span><span>KIISE Transactions on Computing Practices, Vol. 31, No. 4, pp. 211-216, 2025</span></div>
