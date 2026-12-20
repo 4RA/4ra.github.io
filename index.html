@@ -37,12 +37,13 @@ b,strong{color:var(--h)}.top p b{font-weight:600}
 .note{color:var(--mute);font-size:14px}
 footer{max-width:1000px;margin:0 auto;padding:0 24px 40px;color:var(--mute);font-size:14px}
 @media(max-width:700px){main{padding:36px 18px}.top{grid-template-columns:minmax(0,1fr);gap:20px}.photo{max-width:200px}}
-.lang{display:flex;justify-content:flex-end;gap:12px;font-size:14px;margin-bottom:16px}.lang [aria-current]{color:var(--mute);text-decoration:none}
+.lang{display:flex;gap:12px}.lang button{font:inherit;color:var(--h);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}.lang button[aria-pressed=true]{color:var(--mute);text-decoration:none;cursor:default}.lang button:focus-visible{outline:2px solid var(--h);outline-offset:2px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </style>
 </head>
 <body>
 <main>
-<nav class="lang" aria-label="Language"><a href="./" aria-current="page" lang="en">English</a><a href="ko.html" lang="ko">한국어</a></nav>
+<div id="en" lang="en">
 
 <section class="top">
   <img class="photo" src="photo.jpg" alt="Sara Yu" width="640" height="800">
@@ -70,7 +71,7 @@ footer{max-width:1000px;margin:0 auto;padding:0 24px 40px;color:var(--mute);font
   <div class="e"><span><b><a href="https://www.sookmyung.ac.kr/">Sookmyung Women's University</a></b>, Seoul, Republic of Korea</span><span><a href="http://cs.sookmyung.ac.kr/~kylee/dilab/">Data Intelligence Laboratory</a></span><span>Graduate Researcher • 2023 – 2024</span><span>Undergraduate Research Intern • 2021 – 2023</span></div>
 </section>
 
-<section id="publications">
+<section id="publications-en">
   <h2>Publications</h2>
   <h3>Journal Publications</h3>
   <div class="pub"><span><span class="id">[j.2]</span><span class="t">An LSH-based Bulk Loading Method for HNSW Indexes</span></span><span><strong>S. Yu</strong> and K. Y. Lee</span><span>KIISE Transactions on Computing Practices, Vol. 31, No. 4, pp. 211-216, 2025</span></div>
@@ -111,7 +112,84 @@ footer{max-width:1000px;margin:0 auto;padding:0 24px 40px;color:var(--mute);font
   <div class="e"><span>Minister's Award, Ministry of Science and ICT, Data Youth Campus, 2021</span></div>
 </section>
 
+</div>
+<div id="ko" lang="ko" hidden>
+
+<section class="top">
+  <img class="photo" src="photo.jpg" alt="유사라" width="640" height="800">
+  <div>
+    <h1>유사라 <span style="font-weight:400;color:var(--mute);font-size:.7em">Sara Yu</span></h1>
+    <p class="mail"><a href="mailto:4rahihello@gmail.com">4rahihello@gmail.com</a></p>
+    <p>KT Agentic AI Lab에서 AI 리서치 엔지니어로 일하고 있습니다. 숙명여자대학교에서 컴퓨터과학 석사 학위를 받았습니다.</p>
+    <p>AI 에이전트가 필요한 지식을 찾아 더 나은 결정을 돕는 기술을 연구합니다. 질문에 맞는 정보를 찾아 답하는 <b>지식 에이전트</b>, 대화를 통해 알맞은 상품을 골라 이유와 함께 추천하는 <b>추천 에이전트</b>, 지식을 그래프로 정리해 검색에 활용하는 <b>GraphRAG</b>와 <b>온톨로지</b>를 다룹니다.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/sara-yu/">LinkedIn</a>
+      <a href="https://github.com/4RA">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>학력</h2>
+  <div class="e"><span><b><a href="https://www.sookmyung.ac.kr/">숙명여자대학교</a></b>, 서울</span><span>컴퓨터과학 석사 • 2023 – 2024</span><span>· 학위 논문: HNSW 인덱스 구조를 위한 효율적인 벌크 로딩 기법 (지도교수: <a href="http://cs.sookmyung.ac.kr/~kylee/">이기용 교수님</a>)</span><span>컴퓨터과학 학사 • 2019 – 2023</span><span>· 우등 졸업</span></div>
+</section>
+
+<section>
+  <h2>경력</h2>
+  <div class="e"><span><b><a href="https://www.kt.com/">KT</a></b>, 서울</span><span>Agentic AI Lab, Search AI</span><span>AI 리서치 엔지니어 • 2025 – 현재</span></div>
+  <div class="e"><span><b><a href="https://www.shinhansec.com/">신한투자증권</a></b>, 서울</span><span>AI솔루션부</span><span>AI 엔지니어 인턴 • 2024</span></div>
+  <div class="e"><span><b><a href="https://www.sookmyung.ac.kr/">숙명여자대학교</a></b>, 서울</span><span><a href="http://cs.sookmyung.ac.kr/~kylee/dilab/">데이터 인텔리전스 연구실</a></span><span>대학원 연구원 • 2023 – 2024</span><span>학부 연구생 • 2021 – 2023</span></div>
+</section>
+
+<section id="publications-ko" lang="en">
+  <h2 lang="ko">논문</h2>
+  <h3 lang="ko">학술지</h3>
+  <div class="pub"><span><span class="id">[j.2]</span><span class="t">An LSH-based Bulk Loading Method for HNSW Indexes</span></span><span><strong>S. Yu</strong> and K. Y. Lee</span><span>KIISE Transactions on Computing Practices, Vol. 31, No. 4, pp. 211-216, 2025</span></div>
+  <div class="pub"><span><span class="id">[j.1]</span><span class="t">Development of an Electric Scooter Photo Recognition System Using YOLO</span></span><span>C. Kim, <strong>S. Yu</strong> and K. Y. Lee</span><span>Journal of Information Processing Systems (JIPS), Vol. 20, No. 6, pp. 827-840, 2024</span></div>
+
+  <h3 lang="ko">학술대회</h3>
+  <div class="pub"><span><span class="id">[c.17]</span><span class="t">Kiii-Kiii: Korean Identifiers, Identifiability, and Ill-formed Inputs — A Regulation-Grounded Benchmark for Financial PII Detection</span></span><span>E. Shin*, <strong>S. Yu</strong>*, S. Kim, M. Shin, Y. Hwang and H. Lee</span><span>ACM International Conference on AI in Finance (ICAIF) 2026, Workshop on Financial AI Security, Privacy and Safety, 2026</span></div>
+  <div class="pub"><span><span class="id">[c.16]</span><span class="t">Profiling What Matters: Context-Aware Item Profiles from Large-Scale Metadata for LLM Recommenders</span> <a href="https://arxiv.org/pdf/2608.20801">[PDF]</a></span><span>D. Hwang, S. Lee, C. Park, <strong>S. Yu</strong> and S. Kang</span><span>ACM International Conference on Information and Knowledge Management (CIKM) 2026</span></div>
+  <div class="pub"><span><span class="id">[c.15]</span><span class="t">NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance</span> <a href="https://arxiv.org/pdf/2507.09601">[PDF]</a></span><span>H. Lee*, <strong>S. Yu</strong>*, Y. Hwang*, J. Choi, H. Ahn, S. Jung and Y. Yu</span><span>ACM International Conference on Information and Knowledge Management (CIKM) 2025</span></div>
+  <div class="pub"><span><span class="id">[c.14]</span><span class="t">TWICE: What Advantages Can Low-Resource Domain-Specific Embedding Model Bring?</span> <a href="https://arxiv.org/pdf/2502.07131">[PDF]</a></span><span>Y. Hwang*, S. Jung*, <strong>S. Yu</strong>* and H. Lee*</span><span>International Conference on Learning Representations (ICLR) 2025, FinancialAI Workshop</span></div>
+  <div class="pub"><span><span class="id">[c.13]</span><span class="t">Efficient HNSW Graph Index Construction Method Using Locality-Sensitive Hashing</span> <span class="aw">🏅 <a href="https://www.sookmyung.ac.kr/kr/news/award-news.do?mode=view&amp;articleNo=86720">Best Presentation Paper Award</a></span></span><span><strong>S. Yu</strong> and K. Y. Lee</span><span>Korea Computer Congress (KCC) 2024, pp. 176-178</span></div>
+  <div class="pub"><span><span class="id">[c.12]</span><span class="t">Extending Transformer to Predict Both the Order and Occurrence Times of Elements in a Sequence</span></span><span>H. Ryu, <strong>S. Yu</strong> and K. Y. Lee</span><span>IEEE International Conference on Big Data and Smart Computing (BigComp) 2024, pp. 371-372</span></div>
+  <div class="pub"><span><span class="id">[c.11]</span><span class="t">Development of a MapReduce-based High-Speed Pseudonymization System for Large-Scale Structured Data</span></span><span><strong>S. Yu</strong>, E. Jang and K. Y. Lee</span><span>Korea Software Congress (KSC) 2023</span></div>
+  <div class="pub"><span><span class="id">[c.10]</span><span class="t">A BERT-based Sequential Recommendation System Reflecting Item Order and Side Information</span></span><span>S. Cho, Y. Kim, H. Ko, E. Jang, <strong>S. Yu</strong>, H. Shin and K. Y. Lee</span><span>Korea Software Congress (KSC) 2023</span></div>
+  <div class="pub"><span><span class="id">[c.9]</span><span class="t">Development of a Korean Font Classification System for Images Based on Syllable-Level Text Recognition</span></span><span><strong>S. Yu</strong>, Y. Kim, J. Song and K. Y. Lee</span><span>Annual Conference of KIPS (ACK) 2023</span></div>
+  <div class="pub"><span><span class="id">[c.8]</span><span class="t">An Efficient Cross-Modal Retrieval Technique Using Multi-Modal Contrastive Learning and Deep Hashing</span></span><span><strong>S. Yu</strong>, H. Ryu and K. Y. Lee</span><span>Korea Computer Congress (KCC) 2023</span></div>
+  <div class="pub"><span><span class="id">[c.7]</span><span class="t">Deep Clustering Based on Vision Transformer (ViT) for Images</span> <span class="aw">🏅 <a href="https://www.sookmyung.ac.kr/kr/news/award-news.do?mode=view&amp;articleNo=83392">Best Paper Award</a></span></span><span>H. Shin, <strong>S. Yu</strong> and K. Y. Lee</span><span>Annual Spring Conference of KIPS (ASK) 2023</span></div>
+  <div class="pub"><span><span class="id">[c.6]</span><span class="t">TI-former: A Time-Interval Prediction Transformer for Timestamped Sequences</span></span><span>H. Ryu, <strong>S. Yu</strong> and K. Y. Lee</span><span>IEEE/ACIS International Conference on Software Engineering Research, Management and Applications (SERA) 2023</span></div>
+  <div class="pub"><span><span class="id">[c.5]</span><span class="t">A Multimodal Retrieval System Utilizing Contrastive Language-Image Learning</span></span><span><strong>S. Yu</strong>, H. Shin and K. Y. Lee</span><span>Korea Contents Association Conference 2023</span></div>
+  <div class="pub"><span><span class="id">[c.4]</span><span class="t">A Method to Measure Personal Information Identification Risk Using Autoencoders</span></span><span><strong>S. Yu</strong>, H. Shin and K. Y. Lee</span><span>Korea Software Congress (KSC) 2022</span></div>
+  <div class="pub"><span><span class="id">[c.3]</span><span class="t">Development of a YOLO-Based Electric Kick Scooter Photo Recognition System</span> <span class="aw">🏅 Best Industry-University Cooperation Paper Award</span></span><span>C. Kim, H. Kong, G. Kim, <strong>S. Yu</strong>, S. Yoon, J. Lee, S. Song and K. Y. Lee</span><span>Annual Conference of KIPS (ACK) 2022</span></div>
+  <div class="pub"><span><span class="id">[c.2]</span><span class="t">Suggestions Through Analysis of Nature-based Solution Research Trends</span> <span class="aw">🏅 Best Poster Paper Award</span></span><span>D. Kwak, H. Seo, E. Jang, C. Kim, <strong>S. Yu</strong>, K. Y. Lee and E. Choi</span><span>Conference of The Korean Society of Climate Change Research 2022</span></div>
+  <div class="pub"><span><span class="id">[c.1]</span><span class="t">An LSTM-based Point-Of-Interest Recommendation System Considering Stay Time</span></span><span><strong>S. Yu</strong>, C. Kim and K. Y. Lee</span><span>Korea Computer Congress (KCC) 2022</span></div>
+  <p class="note" lang="ko">(* 공동 제1저자)</p>
+</section>
+
+<section>
+  <h2 lang="ko">특허</h2>
+  <div class="e"><span>K. Y. Lee, <strong>S. Yu</strong> and H. Shin, "Method, apparatus and computer program for determining a risk of identifying personal information using anomaly detection," 특허 출원, 출원번호 10-2022-0184493, 2022</span></div>
+</section>
+
+<section>
+  <h2>수상</h2>
+  <div class="e"><span><a href="https://www.sookmyung.ac.kr/kr/news/award-news.do?mode=view&amp;articleNo=86720">우수발표논문상</a>, 한국컴퓨터종합학술대회 (KCC 2024), 2024</span></div>
+  <div class="e"><span><a href="https://www.sookmyung.ac.kr/kr/news/award-news.do?mode=view&amp;articleNo=83392">우수논문상</a>, 한국정보처리학회 춘계학술발표대회 (ASK 2023), 2023</span></div>
+  <div class="e"><span>교육부장관상, 위밋(Wemeet) 프로젝트 (빅데이터), 2023</span></div>
+  <div class="e"><span>산학협력 우수논문상, 한국정보처리학회 추계학술발표대회 (ACK 2022), 2022</span></div>
+  <div class="e"><span>과학기술정보통신부장관상, 데이터 청년 캠퍼스, 2021</span></div>
+</section>
+
+</div>
 </main>
-<footer>© 2026 Sara Yu · Last updated December 2026</footer>
+<footer><span>© 2026 Sara Yu · Last updated December 2026</span><span class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ko" aria-pressed="false" lang="ko">한국어</button></span></footer>
+<script>
+// Switch language in place; remember the choice.
+function setLang(l){for(const id of['en','ko'])document.getElementById(id).hidden=id!==l;document.documentElement.lang=l;for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===l);try{localStorage.lang=l}catch(e){}}
+for(const b of document.querySelectorAll('.lang button'))b.onclick=()=>setLang(b.dataset.l);
+try{if(localStorage.lang==='ko')setLang('ko')}catch(e){}
+</script>
 </body>
 </html>
